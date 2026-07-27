@@ -1,4 +1,4 @@
-# Workforce Outcomes Data Quality Command Center
+# Workforce Outcomes Data Quality Analysis
 
 ## Motivation
 
@@ -22,7 +22,7 @@ Five deterministic synthetic source tables model intake, enrollment, employment 
 
 ![Program placement rate by service program](docs/images/program-placement-rate.png)
 
-**Quality-monitoring view** — expose exception days against a 99.5% operating target before certifying dashboard refreshes.
+**Quality-monitoring evidence** — expose exception days against a 99.5% operating target before certifying metric refreshes.
 
 ![Daily data-quality pass rate](docs/images/quality-pass-rate-trend.png)
 
@@ -35,7 +35,7 @@ Five deterministic synthetic source tables model intake, enrollment, employment 
 1. ADF-style run history and source extracts land in Azure SQL-shaped tables.
 2. SQL checks detect duplicate outcomes, invalid chronology, and wage outliers.
 3. A certified semantic model produces program-level Power BI cards. Suggested DAX is documented in the [analysis plan](analysis/analysis_plan.md).
-4. The generated outputs provide an inspectable starting point for a Power BI dashboard and IT/data-steward review.
+4. The generated outputs provide an inspectable input to Power BI reporting and IT/data-steward review.
 
 ## What the analysis says
 
@@ -67,4 +67,4 @@ Inspect `analysis/outputs/` for KPI, program, and rule summaries. Azure SQL-comp
 
 ## Caveats and limitations
 
-This is a synthetic scenario, not a production dashboard or a connection to Azure. It demonstrates model, pipeline, and quality-monitoring design; thresholds, data ownership, access controls, and Power BI refresh schedules require stakeholder validation before implementation.
+This is a synthetic scenario, not a production reporting system or a connection to Azure. It demonstrates model, pipeline, and quality-monitoring design; thresholds, data ownership, access controls, and Power BI refresh schedules require stakeholder validation before implementation.

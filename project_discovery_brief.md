@@ -14,7 +14,7 @@ Intake creates a participant identity; program enrollment captures service deliv
 
 ## Alternatives considered
 
-A generic dashboard was rejected because it would underplay the data-system and quality-monitoring requirements. A written memo alone was rejected because the JD explicitly asks for dashboards and Power BI cards. The selected focused analytics workbench makes the model, checks, evidence, and recommended operating rhythm inspectable.
+A generic reporting surface was rejected because it would underplay the data-system and quality-monitoring requirements. A written memo alone was rejected because the JD explicitly asks for leader-facing Power BI cards. The selected focused analytics workbench makes the model, checks, evidence, and recommended operating rhythm inspectable.
 
 ## Selected artifact
 
