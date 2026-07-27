@@ -1,0 +1,6 @@
+rule_name,records_tested,failed_records,pass_rate
+duplicate_outcome_check,30000,48,99.84
+outcome_date_after_intake,30000,89,99.703
+participant_id_not_null,30000,59,99.803
+program_mapping_complete,30000,52,99.827
+wage_in_expected_range,30000,69,99.77
